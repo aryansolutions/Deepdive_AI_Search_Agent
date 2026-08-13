@@ -1,0 +1,8 @@
+[project]
+name = "deepdive"
+version = "0.1.0"
+description = "An autonomous multi-agent research system built on LangGraph and the OpenAI API."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
